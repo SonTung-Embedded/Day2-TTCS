@@ -1,0 +1,19 @@
+# Eclipse
+.metadata/
+.settings/
+.project
+.cproject
+*.launch
+
+# STM32 / Build
+Debug/
+Release/
+build/
+
+# VS Code
+.vscode/
+
+# OS
+Thumbs.db
+.DS_Store
+
