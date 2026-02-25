@@ -1,0 +1,10 @@
+08:42:09 **** Incremental Build of configuration Debug for project Test run ****
+Info: Internal Builder is used for build
+gcc -O0 -g3 -Wall -c -fmessage-length=0 -o code.o "..\\code.c" 
+gcc -mconsole -o "Test run.exe" code.o 
+C:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/15.1.0/../../../../x86_64-w64-mingw32/bin/ld.exe: C:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/15.1.0/../../../../lib/libmingw32.a(lib64_libmingw32_a-crtexewin.o): in function `main':
+D:/W/B/src/mingw-w64/mingw-w64-crt/crt/crtexewin.c:66:(.text.startup+0xb5): undefined reference to `WinMain'
+collect2.exe: error: ld returned 1 exit status
+
+08:42:09 Build Failed. 2 errors, 0 warnings. (took 356ms)
+

@@ -1,0 +1,20 @@
+08:31:28 **** Incremental Build of configuration Debug for project test_lumi ****
+make -j8 all 
+arm-none-eabi-gcc "../Src/main.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DNUCLEO_F401RE -DSTM32 -DSTM32F401RETx -DSTM32F4 -c -I../Inc -I"E:/SDK_1.0.3_NUCLEO-F401RE-20260118T124911Z-3-001/SDK_1.0.3_NUCLEO-F401RE/shared/Drivers/CMSIS/Include" -I"E:/SDK_1.0.3_NUCLEO-F401RE-20260118T124911Z-3-001/SDK_1.0.3_NUCLEO-F401RE/shared/Drivers/STM32F401RE_StdPeriph_Driver/inc" -I"E:/SDK_1.0.3_NUCLEO-F401RE-20260118T124911Z-3-001/SDK_1.0.3_NUCLEO-F401RE/shared/Middle/button" -I"E:/SDK_1.0.3_NUCLEO-F401RE-20260118T124911Z-3-001/SDK_1.0.3_NUCLEO-F401RE/shared/Middle/buzzer" -I"E:/SDK_1.0.3_NUCLEO-F401RE-20260118T124911Z-3-001/SDK_1.0.3_NUCLEO-F401RE/shared/Middle/led" -I"E:/SDK_1.0.3_NUCLEO-F401RE-20260118T124911Z-3-001/SDK_1.0.3_NUCLEO-F401RE/shared/Middle/rtos" -I"E:/SDK_1.0.3_NUCLEO-F401RE-20260118T124911Z-3-001/SDK_1.0.3_NUCLEO-F401RE/shared/Middle/sensor" -I"E:/SDK_1.0.3_NUCLEO-F401RE-20260118T124911Z-3-001/SDK_1.0.3_NUCLEO-F401RE/shared/Middle/serial" -I"E:/SDK_1.0.3_NUCLEO-F401RE-20260118T124911Z-3-001/SDK_1.0.3_NUCLEO-F401RE/shared/Middle/ucglib" -I"E:/SDK_1.0.3_NUCLEO-F401RE-20260118T124911Z-3-001/SDK_1.0.3_NUCLEO-F401RE/shared/Utilities" -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -MMD -MP -MF"Src/main.d" -MT"Src/main.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Src/main.o"
+arm-none-eabi-gcc -o "test_lumi.elf" @"objects.list"  -lLibraries -mcpu=cortex-m4 -T"E:\laptrinhC\test_lumi\STM32F401RETX_FLASH.ld" --specs=nosys.specs -Wl,-Map="test_lumi.map" -Wl,--gc-sections -static -L"E:\SDK_1.0.3_NUCLEO-F401RE-20260118T124911Z-3-001\SDK_1.0.3_NUCLEO-F401RE\lib_stm" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: test_lumi.elf
+ 
+arm-none-eabi-size   test_lumi.elf 
+arm-none-eabi-objdump -h -S  test_lumi.elf  > "test_lumi.list"
+arm-none-eabi-objcopy  -O binary  test_lumi.elf  "test_lumi.bin"
+   text	   data	    bss	    dec	    hex	filename
+  15360	     48	   6264	  21672	   54a8	test_lumi.elf
+Finished building: default.size.stdout
+ 
+Finished building: test_lumi.bin
+ 
+Finished building: test_lumi.list
+ 
+
+08:31:29 Build Finished. 0 errors, 0 warnings. (took 570ms)
+

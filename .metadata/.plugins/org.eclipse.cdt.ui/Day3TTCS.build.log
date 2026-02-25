@@ -1,0 +1,11 @@
+09:25:38 **** Rebuild of configuration Debug for project Day3TTCS ****
+Info: Internal Builder is used for build
+gcc -O0 -g3 -Wall -c -fmessage-length=0 -o test.o "..\\test.c" 
+gcc -O0 -g3 -Wall -c -fmessage-length=0 -o main.o "..\\main.c" 
+gcc -o Day3TTCS.exe main.o test.o 
+C:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/15.1.0/../../../../x86_64-w64-mingw32/bin/ld.exe: test.o: in function `main':
+E:/laptrinhC/Day3TTCS/Debug/../test.c:9: multiple definition of `main'; main.o:E:/laptrinhC/Day3TTCS/Debug/../main.c:10: first defined here
+collect2.exe: error: ld returned 1 exit status
+
+09:25:39 Build Failed. 2 errors, 0 warnings. (took 826ms)
+
